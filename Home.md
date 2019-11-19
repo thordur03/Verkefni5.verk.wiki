@@ -1,6 +1,6 @@
 # Verkefni 6
 
-## Pushbutton (Digital Input) 6.1
+## 6.1 Pushbutton (Digital Input)
 1. Ljósið slekkur ekki á sér
 2. Því takkinn mælir gnd
 ```arduino
@@ -25,3 +25,4 @@ void loop()
   delay(10); 
 }
 ```
+## 5.2 Potentiometer (Analog Input)

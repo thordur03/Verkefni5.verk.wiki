@@ -3,7 +3,7 @@
 ## Pushbutton (Digital Input) 6.1
 1. Ljósið slekkur ekki á sér
 2. Því takkinn mælir gnd
-```python
+```arduino
    int buttonState = 0;
 
 void setup()

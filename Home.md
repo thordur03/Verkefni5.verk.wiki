@@ -1,0 +1,27 @@
+# Verkefni 6
+
+## Pushbutton (Digital Input) 6.1
+1. Ljósið slekkur ekki á sér
+2. Því takkinn mælir gnd
+```python
+   int buttonState = 0;
+
+void setup()
+{
+  pinMode(2, INPUT);
+  pinMode(13, OUTPUT);
+}
+
+void loop()
+{
+
+  buttonState = digitalRead(2);
+
+  if (buttonState == LOW) {
+    digitalWrite(13, HIGH);
+  } else {
+    digitalWrite(13, LOW);
+  }
+  delay(10); 
+}
+```

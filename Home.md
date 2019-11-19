@@ -4,7 +4,7 @@
 1. Ljósið slekkur ekki á sér
 2. Því takkinn mælir gnd
 ```arduino
-   int buttonState = 0;
+int buttonState = 0;
 
 void setup()
 {
@@ -26,3 +26,5 @@ void loop()
 }
 ```
 ## 5.2 Potentiometer (Analog Input)
+1. ADC breytir voltum frá 0 upp í 5 í númer frá 0 til 1023
+2. 

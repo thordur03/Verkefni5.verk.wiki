@@ -2,8 +2,9 @@
 
 ## 5.1 Pushbutton (Digital Input)
 
-<a href="youtube.com/watch?v=53QuGf-Fnsk&feature=youtu.be" target="_blank"><img src="https://i.imgur.com/dEPSzc1.png" 
-alt="youtube video" width="240" height="180" /></a> 
+<
+
+[![Video](http://img.youtube.com/vi/53QuGf-Fnsk/0.jpg)](http://www.youtube.com/watch?v=53QuGf-Fnsk)
 
 1. Ljósið slekkur ekki á sér
 2. Því takkinn mælir gnd
@@ -30,9 +31,7 @@ void loop()
 }
 ```
 ## 5.2 Potentiometer (Analog Input)
-<a href="https://www.youtube.com/watch?v=BqHdm97uwBE&feature=youtu.be" target="_blank"><img src="https://i.imgur.com/Gx0WQjN.png" 
-alt="youtube video" width="240" height="180" /></a>
-
+[![Video](http://img.youtube.com/vi/BqHdm97uwBE/0.jpg)](http://www.youtube.com/watch?v=BqHdm97uwBE)
 1. ADC breytir voltum frá 0 upp í 5 í númer frá 0 til 1023
 2. með analog höfum við range frá 0 og til 1023 en ef við notum digital ertu bara með annað hvor 0 eða 1 þannig peran blikkar annaðhvort hægt eða hratt ekkert á milli
 ```c++
@@ -67,9 +66,7 @@ void loop()
 1. Því að photoresistorinn maælir frá 0-1023 en LED ljós tekur bara inn 0-255 þannig við notum map til að breyta því
 ## 5.5 Ultra sonic distance sensor
 
-<a href="https://www.youtube.com/watch?v=53QuGf-Fnsk&feature=youtu.be" target="_blank"><img src="https://i.imgur.com/iIvLViX.png" 
-alt="youtube video" width="240" height="180" /></a>
-
+[![Video](http://img.youtube.com/vi/jYr-oAQbFpU/0.jpg)](http://www.youtube.com/watch?v=jYr-oAQbFpU)
 2. Pulsein mælir í millasekúndum hversu lengi það tekur að ljós fari frá HIGH til LOW eða öfugt
 
 ```c++

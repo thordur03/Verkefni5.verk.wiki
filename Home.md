@@ -128,3 +128,11 @@ void loop()
   delay(100); // Wait for 100 millisecond(s)
 }
 ```
+2. Pulsein mælir í millasekúndum hversu lengi það tekur að ljós fari frá HIGH til LOW eða öfugt
+
+## 5.6 Project 5: Mood Cue (servo motor)
+1. capasitor hjálpar við að slétta spennubreytinganar þegar servoinn hreyfist
+2.því þeir eru oft notaðir fyrir hendur á robot eða stýri á RC bíl og það þarf ekki meiri snúning fyrir það
+## 5.7
+1. Duty cycle er hversu lengi það gefur og það frecency er hversu oft það gefur rafmagn
+2.

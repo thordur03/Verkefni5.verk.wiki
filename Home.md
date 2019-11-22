@@ -28,7 +28,7 @@ void loop()
 ## 5.2 Potentiometer (Analog Input)
 1. ADC breytir voltum frá 0 upp í 5 í númer frá 0 til 1023
 2. með analog höfum við range frá 0 og til 1023 en ef við notum digital ertu bara með annað hvor 0 eða 1 þannig peran blikkar annaðhvort hægt eða hratt ekkert á milli
-```c++´
+```c++
 int sensorValue = 0;
 
 void setup()
@@ -50,4 +50,5 @@ void loop()
   
   delay(sensorValue); 
 }
+
 ```

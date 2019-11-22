@@ -1,6 +1,10 @@
 # Verkefni 5
 
 ## 5.1 Pushbutton (Digital Input)
+
+<a href="youtube.com/watch?v=53QuGf-Fnsk&feature=youtu.be" target="_blank"><img src="https://i.imgur.com/dEPSzc1.png" 
+alt="youtube video" width="240" height="180" /></a> 
+
 1. Ljósið slekkur ekki á sér
 2. Því takkinn mælir gnd
 ```c++
@@ -26,6 +30,9 @@ void loop()
 }
 ```
 ## 5.2 Potentiometer (Analog Input)
+<a href="https://www.youtube.com/watch?v=BqHdm97uwBE&feature=youtu.be" target="_blank"><img src="https://i.imgur.com/Gx0WQjN.png" 
+alt="youtube video" width="240" height="180" /></a>
+
 1. ADC breytir voltum frá 0 upp í 5 í númer frá 0 til 1023
 2. með analog höfum við range frá 0 og til 1023 en ef við notum digital ertu bara með annað hvor 0 eða 1 þannig peran blikkar annaðhvort hægt eða hratt ekkert á milli
 ```c++
@@ -54,10 +61,17 @@ void loop()
 
 ```
 ## 5.3 Using the Serial Monitor
+
 1. baud númerið breytir hversu hratt talvan sendir bita yfir á arduino 
 ## 5.4 Photoresistor (Analog Input)
 1. Því að photoresistorinn maælir frá 0-1023 en LED ljós tekur bara inn 0-255 þannig við notum map til að breyta því
-## 5.5
+## 5.5 Ultra sonic distance sensor
+
+<a href="https://www.youtube.com/watch?v=53QuGf-Fnsk&feature=youtu.be" target="_blank"><img src="https://i.imgur.com/iIvLViX.png" 
+alt="youtube video" width="240" height="180" /></a>
+
+2. Pulsein mælir í millasekúndum hversu lengi það tekur að ljós fari frá HIGH til LOW eða öfugt
+
 ```c++
 int distanceThreshold = 0;
 
@@ -128,11 +142,11 @@ void loop()
   delay(100); // Wait for 100 millisecond(s)
 }
 ```
-2. Pulsein mælir í millasekúndum hversu lengi það tekur að ljós fari frá HIGH til LOW eða öfugt
+
 
 ## 5.6 Project 5: Mood Cue (servo motor)
 1. capasitor hjálpar við að slétta spennubreytinganar þegar servoinn hreyfist
 2.því þeir eru oft notaðir fyrir hendur á robot eða stýri á RC bíl og það þarf ekki meiri snúning fyrir það
 ## 5.7
 1. Duty cycle er hversu lengi það gefur og það frecency er hversu oft það gefur rafmagn
-2.
+2.Frequency er mæld með því að skoða hversu margar bylgjur af rafmagni koma á sekúndu.
